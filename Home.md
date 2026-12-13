@@ -22,19 +22,22 @@ VaRest is released under the MIT license.
 
 ## Install
 
-`develop` targets **Unreal Engine 5.8**. Copy that branch into your project's `Plugins` folder, enable **VaRest**, and restart the editor.
+For **Unreal Engine 5.9**, use the [`develop` branch](https://github.com/vengaunt/VaRest/tree/develop). For **Unreal Engine 5.8**, use the [`v1.2.0` release](https://github.com/vengaunt/VaRest/releases/tag/v1.2.0).
 
-Older engine lines are on their own branches:
+Copy the plugin source for your engine version into your project's `Plugins` folder, enable **VaRest**, and restart the editor.
 
-| Branch | Unreal Engine |
+Select the source that matches your engine version:
+
+| Source | Unreal Engine |
 | --- | --- |
-| `develop` | 5.8 |
+| [`develop`](https://github.com/vengaunt/VaRest/tree/develop) | 5.9 |
+| [`v1.2.0`](https://github.com/vengaunt/VaRest/releases/tag/v1.2.0) | 5.8 |
 | `origin/5.5` | 5.5 |
 | `5.4` | 5.4 |
 | `5.0` | 5.0 |
 | `4.27` through `4.19` | the version in the branch name |
 
-5.6 and 5.7 were added on the way to the current 5.8 update. The plugin modules are allowed on Win64, Linux, Mac, Oculus, iOS, and Android.
+Support for Unreal Engine 5.6 and 5.7 was added in earlier updates. The plugin modules are allowed on Win64, Linux, Mac, Oculus, iOS, and Android.
 
 ## Make a request
 
