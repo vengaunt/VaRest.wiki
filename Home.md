@@ -2,7 +2,7 @@
 
 VaRest is an Unreal Engine plugin for HTTP and JSON. Requests, JSON objects, and JSON values are Blueprint types, so a REST call does not need C++.
 
-The original plugin was created by Vladimir Alyamkin. That repository is archived. With his permission, [Ziya Bahceci](https://www.ziyabahceci.com) maintains this continuation.
+Vladimir Alyamkin created the original VaRest and now develops [VaRest 2.x](https://github.com/ufna/VaRest), which requires C++ integration and is not a drop-in upgrade for existing Blueprint nodes and events. With his permission, [Ziya Bahceci](https://www.ziyabahceci.com) maintains the original VaRest 1.x Blueprint API in this fork.
 
 * [Fab listing](https://www.fab.com/listings/5b751595-fe3e-4e85-b217-9b5496ab6d3f)
 * [GitHub](https://github.com/vengaunt/VaRest)
